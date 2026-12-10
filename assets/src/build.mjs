@@ -175,11 +175,10 @@ ${fonts}
 }
 
 const SECTIONS = [
-  ['featured', '01', 'Featured work', 'LIVE'],
-  ['projects', '02', 'More live projects', 'LIVE'],
-  ['milestones', '03', 'Milestones', ''],
-  ['toolbox', '04', 'Toolbox', ''],
-  ['activity', '05', 'Activity', ''],
+  ['work', '01', 'Work', ''],
+  ['milestones', '02', 'Milestones', ''],
+  ['toolbox', '03', 'Toolbox', ''],
+  ['activity', '04', 'Activity', ''],
 ];
 
 for (const theme of Object.keys(THEMES)) {
