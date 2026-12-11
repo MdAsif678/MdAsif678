@@ -65,9 +65,6 @@ Hi, I'm Asif, a BCA student at Aliah University in Kolkata. I like building webs
 </picture>
 
 <table>
-  <tr><td><b>Data Sprint 2.0</b></td><td>Finalist with team Breaking Bugs. Anveshan, NIE Karnataka, November 2026</td></tr>
-  <tr><td><b>CineScope</b></td><td>Hackathon finalist, with my team</td></tr>
-  <tr><td><b>Cognitia</b></td><td>Built at the COGNITIA 2026 hackathon with team Code-Blooded, now open source</td></tr>
   <tr><td><b>Data Science and Machine Learning</b></td><td>NASSCOM FutureSkills Prime, Gold</td></tr>
 </table>
 
